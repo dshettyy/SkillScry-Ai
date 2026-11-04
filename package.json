@@ -1,0 +1,23 @@
+{
+  "name": "skillscry-ai",
+  "version": "1.0.0",
+  "description": "SkillsCry AI is an AI-powered resume analyzer that evaluates resumes, identifies skill gaps, and provides personalized recommendations to improve career opportunities and job readiness.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dshettyy/SkillScry-Ai.git"
+  },
+  "author": "D Shetty",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dshettyy/SkillScry-Ai/issues"
+  },
+  "homepage": "https://github.com/dshettyy/SkillScry-Ai#readme",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}
