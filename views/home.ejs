@@ -1,12 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkillScry Ai</title>
-   <link rel="stylesheet" href="/css/style.css">
+    <title>Skillscry Ai</title>
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 </head>
+
 <body>
-    <h1>SkillScry Ai</h1>
+    <nav class="nav">
+        <div class="logo">
+            SkillScry Ai
+            
+        </div>
+    </nav>
+    <h1 class="header-title">Ai Resume Analyser</h1>
+    <p class="header-desc">Elevate your job hunt with an AI-crafted resume that highlights your strengths and
+        accelerates results.
+        <span class="line2">Save time, impress recruiters, and secure more interviews</span>
+    </p>
+    
+<main class="main-container">
+
+    <div class="upload-card">
+
+        <!-- Upload Area -->
+        <label for="file-upload" class="upload-area">
+
+            <div class="upload-icon">📄</div>
+
+            <h2>Ready to check your resume?</h2>
+
+            <p>Click here to upload and get your free ATS analysis</p>
+
+            <input
+                type="file"
+                id="file-upload"
+                name="uploadedFile"
+                accept=".pdf,.doc,.docx"
+                required
+            />
+
+        </label>
+
+        <!-- Upload Button -->
+        <button type="submit" class="upload-btn">
+            <span>Check Your Resume</span>
+            <small>It's free</small>
+            <span class="arrow">→</span>
+        </button>
+
+     
+
+    </div>
+
+</main>
+
 </body>
+
 </html>

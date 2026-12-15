@@ -1,3 +1,155 @@
-body{
-    background-color: aqua;
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
 }
+
+/* Navigation Bar */
+.nav{
+      height: 3.5rem;
+    width: 100%;
+    background-color: #35006f;
+
+    display: flex;
+    align-items: center;
+    padding: 0 2rem;
+}
+.logo{
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-weight: 800;
+    
+}
+
+body{
+    background-color: #ffffff;
+}
+
+/* Header */
+.header-title{
+    padding:40px 20px 20px 20px;
+    display: flex;
+    justify-content: center;
+    color: #35006f;
+}
+.header-desc{
+    padding: 20px;
+    text-align: center;
+    color: #35006f;
+    opacity: 0.95;
+    font-weight: 500;
+    line-height: 1.8;;
+
+}
+.line2{
+    display: block;
+   text-align: center;
+}
+
+
+/* Main Container */
+.main-container {
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 10px;
+    background-color: #f4effa;
+}
+
+/* Main Card */
+.upload-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px rgba(53, 0, 111, 0.10);
+}
+
+/* Upload Area */
+.upload-area {
+    min-height: 150px;
+    border: 2px dashed #c9b8df;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    cursor: pointer;
+    padding: 20px;
+    transition: 0.3s ease;
+}
+
+.upload-area:hover {
+    background-color: #f9f5ff;
+    border-color: #35006f;
+}
+
+.upload-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.upload-area h2 {
+    color: #35006f;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.upload-area p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.upload-area input {
+    display: none;
+}
+
+/* Upload Button */
+.upload-btn {
+    width: 100%;
+    margin-top: 35px;
+    padding: 20px;
+    border: none;
+    border-radius: 12px;
+
+    background-color: #35006f;
+    color: white;
+
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.upload-btn:hover {
+    background-color: #4c1490;
+    transform: translateY(-2px);
+}
+
+.upload-btn small {
+    font-size: 15px;
+}
+
+.arrow {
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px;
+}
+
+
+
